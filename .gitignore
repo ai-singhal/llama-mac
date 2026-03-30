@@ -1,0 +1,4 @@
+.DS_Store
+.venv/
+llama-3.2-3b-instruct/
+llama-3.2-3b-instruct-mlx-q4/
